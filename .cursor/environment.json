@@ -1,0 +1,11 @@
+{
+  "name": "Search By Munawar",
+  "install": "echo 'Static site: no dependencies to install'",
+  "start": "bash .cursor/start.sh",
+  "ports": [
+    {
+      "name": "static-site",
+      "port": 8000
+    }
+  ]
+}
